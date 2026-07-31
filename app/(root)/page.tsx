@@ -2,9 +2,9 @@ import { Button } from "@/components/ui/button";
 
 export default function Home() {
     return (
-        <main className="flex min-h-screen flex-col items-center justify-center gap-4">
+        <main className="flex min-h-screen home-wrapper">
             <h1 className="text-2xl font-bold">Stocks App</h1>
-            <Button>Get Started</Button>
+            Home
         </main>
     );
 }
